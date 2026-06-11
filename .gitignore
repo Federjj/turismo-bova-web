@@ -8,10 +8,11 @@ out/
 next-env.d.ts
 
 # Fuentes locales (las versiones usadas por la web están en public/)
-slider/
-logos/
-imagenes/
-buses/
+# El "/" al inicio ancla al root del repo, NO matchea public/slider/, etc.
+/slider/
+/logos/
+/imagenes/
+/buses/
 
 # Página HTML antigua (referencia, no se deploya)
-anteiorpag/
+/anteiorpag/
