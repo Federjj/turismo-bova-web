@@ -4,7 +4,17 @@ Sitio web de **Turismo Bova** (Transportes TurismoBova E.I.R.L.), empresa de tra
 
 **En producción:** [turismobova.com](https://turismobova.com)
 
-![Página de inicio de turismobova.com](docs/inicio.jpg)
+<p>
+  <img alt="Next.js 15" src="https://img.shields.io/badge/Next.js_15-0e5a8a?style=flat-square&logo=nextdotjs&logoColor=white">
+  <img alt="React 19" src="https://img.shields.io/badge/React_19-0e5a8a?style=flat-square&logo=react&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0e5a8a?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Tailwind CSS 4" src="https://img.shields.io/badge/Tailwind_CSS_4-0e5a8a?style=flat-square&logo=tailwindcss&logoColor=white">
+  <img alt="Motion" src="https://img.shields.io/badge/Motion-0e5a8a?style=flat-square&logo=framer&logoColor=white">
+</p>
+
+<p align="center">
+  <img src="docs/capturas/portada.jpg" alt="Página de inicio de turismobova.com en escritorio y en celular">
+</p>
 
 ## Qué incluye
 
@@ -14,6 +24,21 @@ Sitio web de **Turismo Bova** (Transportes TurismoBova E.I.R.L.), empresa de tra
 - **SEO técnico:** metadatos por página y Open Graph, datos estructurados `LocalBusiness` y `WebSite`, y `sitemap.xml` y `robots.txt` generados en el build.
 - **Accesibilidad:** enlace para saltar al contenido. Con `prefers-reduced-motion`, el carrusel y el titular dejan de rotar y los contadores muestran la cifra final sin contar.
 - **Sitio estático.** `next build` exporta HTML, CSS y JavaScript a `out/`, listo para cualquier hosting.
+
+## Capturas
+
+Tomadas del sitio en producción.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/capturas/servicios.jpg" alt="Sección de servicios del sitio"><br><sub><b>Servicios.</b> Cuatro líneas (personal, turístico, escolar y minero), cada una con su propia página.</sub></td>
+    <td width="50%"><img src="docs/capturas/cobertura.jpg" alt="Sección de cobertura con mapa"><br><sub><b>Cobertura.</b> Las zonas donde opera la empresa, con un mapa.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/capturas/nosotros.jpg" alt="Página Nosotros"><br><sub><b>Nosotros.</b> La historia de la empresa y el acceso a la cotización por WhatsApp.</sub></td>
+    <td width="50%"><img src="docs/capturas/movil.jpg" alt="Tres pantallas del sitio en un celular"><br><sub><b>En el celular.</b> El mismo contenido, adaptado a pantallas pequeñas.</sub></td>
+  </tr>
+</table>
 
 ## Tecnologías
 
@@ -64,6 +89,8 @@ Website of **Turismo Bova** (Transportes TurismoBova E.I.R.L.), a staff, tourist
 - **Technical SEO:** per-page metadata and Open Graph, `LocalBusiness` and `WebSite` structured data, and `sitemap.xml` and `robots.txt` generated at build time.
 - **Accessibility:** skip-to-content link. With `prefers-reduced-motion`, the slider and the headline stop rotating and the counters show their final value without counting up.
 - **Static site.** `next build` exports HTML, CSS and JavaScript to `out/`, ready for any host.
+
+The screenshots above were taken from the live site.
 
 Built with Next.js 15 (App Router, static export), React 19, TypeScript, Tailwind CSS 4 and Motion, with the Geist typeface loaded through `next/font`.
 
